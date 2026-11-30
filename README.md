@@ -23,7 +23,7 @@
 
 ## Download & Documentation
 
-- **Latest Release (`v1.0.0`)**: Download `OmniDB-Setup-1.0.0.exe` and `OmniDB-InstallCollector-1.0.0.exe` (with `.sha256` checksums) from [**Releases**](https://github.com/riski159/OmniDB-Monitor/releases/tag/v1.0.0).
+- **Latest Release (`v1.0.0`)**: Download `OmniDB-Setup-1.0.0.exe` and `OmniDB-InstallCollector-1.0.0.exe` (with `.sha256` checksums) from [**Releases**](https://github.com/omnidb-monitor/OmniDB-Monitor/releases/tag/v1.0.0).
 - **User Guide (`v1.0.0`)**:
   - [OmniDB-Monitor_User-Guide_v1.0.0.pdf](docs/user-guide/OmniDB-Monitor_User-Guide_v1.0.0.pdf)
   - [OmniDB-Monitor_User-Guide_v1.0.0.docx](docs/user-guide/OmniDB-Monitor_User-Guide_v1.0.0.docx)
@@ -185,7 +185,7 @@ Fast Lane runs on its own dedicated queue, while Medium and Heavy lanes share on
 
 ## Installation Guide
 
-1. Download **`OmniDB-Setup-1.0.0.exe`** (and optionally `OmniDB-Setup-1.0.0.exe.sha256` to verify integrity) from the [v1.0.0 Release](https://github.com/riski159/OmniDB-Monitor/releases/tag/v1.0.0).
+1. Download **`OmniDB-Setup-1.0.0.exe`** (and optionally `OmniDB-Setup-1.0.0.exe.sha256` to verify integrity) from the [v1.0.0 Release](https://github.com/omnidb-monitor/OmniDB-Monitor/releases/tag/v1.0.0).
 2. Right-click `OmniDB-Setup-1.0.0.exe` → **Run as administrator**.
 3. Follow the Setup Wizard steps (each field includes inline English guidance):
    - Choose **Standalone (All-in-One)**, **Standalone (Split Roles)**, **Federation**, or **Add Node**.
