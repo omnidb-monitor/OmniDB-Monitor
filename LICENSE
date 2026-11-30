@@ -1,0 +1,52 @@
+OMNIDB MONITOR V2
+PROPRIETARY SOFTWARE LICENSE
+
+Copyright (c) 2026 OmniDB Monitor Development Team.
+All rights reserved.
+
+This repository is NOT open source. The source code, documentation,
+configuration, and build artifacts are made available for reference and
+evaluation only, and remain the exclusive property of the copyright holder.
+
+1. GOVERNING TERMS
+
+The terms that govern installation, evaluation, and production use of the
+software are stated in full in:
+
+    installer/legal/EULA.txt
+
+That document is the authoritative license. This file is a notice that
+identifies the governing terms and the copyright holder. Where this notice
+and the End User License Agreement differ, the End User License Agreement
+prevails.
+
+2. LICENSE TIERS
+
+Tier definitions, instance limits, and orchestrator limits are stated in
+Section 2 of `installer/legal/EULA.txt`.
+
+3. RESTRICTIONS
+
+Section 3 of `installer/legal/EULA.txt` prohibits selling, sublicensing,
+renting, leasing, distributing, reverse engineering, or circumventing the
+licensing mechanisms of the software. No permission is granted by this
+notice beyond what the End User License Agreement grants.
+
+4. PRIVACY
+
+Data handling practices are described in `installer/legal/PRIVACY-NOTICE.txt`.
+
+5. THIRD-PARTY COMPONENTS
+
+The software redistributes and depends on third-party components that carry
+their own licenses, including the VictoriaMetrics binary in
+`tools/VictoriaMetrics/` and the NuGet and npm packages declared in
+`backend/*/*.csproj` and `frontend/package.json`. Those components remain
+under their respective upstream licenses. Nothing in this notice or in the
+End User License Agreement restricts rights granted to you under those
+upstream licenses.
+
+6. CONTACT
+
+Licensing inquiries: open an issue at
+https://github.com/riski159/OmniDB-Monitoring-Dev

@@ -1,0 +1,47 @@
+OMNIDB MONITOR END USER LICENSE AGREEMENT
+Version 1.0.0
+
+IMPORTANT: READ THESE TERMS CAREFULLY BEFORE INSTALLING OR USING THE SOFTWARE.
+
+1. AGREEMENT
+By installing, copying, or using OmniDB Monitor (the "Software"), you agree to this End User License Agreement (the "Agreement"). If you do not agree, do not install or use the Software.
+
+2. LICENSE GRANT
+Subject to this Agreement and payment of any applicable fees, the publisher grants you a limited, non-exclusive, non-transferable license to install and use the Software on servers you own or control, solely to monitor database instances used in your internal operations.
+
+3. EDITIONS AND LIMITS
+The edition and its limits are determined by the license key you activate. The limits encoded in your key take precedence over the defaults below.
+- Evaluation (Trial): available without a key for 3 days from first start. Up to 5 monitored database instances and 1 collector orchestrator. All monitoring features are available except multi-node clustering. When the evaluation ends, licensed features are locked until a valid key is activated; data already collected is not deleted.
+- Standard: by default up to 50 monitored database instances and 3 collector orchestrators. Includes core monitoring, alerts and SQL Agent job monitoring.
+- Enterprise: by default up to 200 monitored database instances and 10 collector orchestrators. Includes all Standard features plus HADR / Always On analysis, predictive capacity analysis, FinOps, enterprise DBA tools and multi-node clustering (scale-out).
+A license certificate may be time-limited or permanent, as stated in the certificate.
+
+3A. ACTIVATION AND ONE ACTIVE INSTALLATION
+Each license certificate may be active on one installation at a time. An installation is one OmniDB repository database together with the SQL Server (or Availability Group) that hosts it; all Central nodes connected to that database count as the same installation. After a certificate is applied the Software must be activated with an Activation Code issued by the publisher for that installation within 7 days. Moving the repository database to another SQL Server requires a new Activation Code; the publisher records each activation and may refuse an activation that would leave the license active on more than one installation. Without a valid activation, licensed features are locked when the 7-day period ends; data collection continues and collected data is not deleted.
+
+4. SUPPORTED PLATFORMS
+The Software monitors Microsoft SQL Server instances, version 2008 R2 or later. Features that SQL Server only provides in newer versions (for example Query Store, Always On availability groups, or certain query statistics) are not available for older instances; the product documentation lists them. Registering other database engines does not provide metric collection unless the product documentation for your version states otherwise. The Software runs on 64-bit Windows Server and uses a customer-provided Microsoft SQL Server instance as its repository.
+
+5. RESTRICTIONS
+You may not: (a) sell, sublicense, rent, lease or distribute the Software; (b) reverse engineer, decompile or disassemble it except where applicable law expressly permits; (c) remove, disable or circumvent license keys, edition limits, trial periods or other licensing mechanisms, including deleting or altering the records the Software keeps to show that an evaluation was already used (one evaluation period per server and per SQL Server instance; reinstalling does not start a new one); (d) use the Software to provide monitoring services to third parties without a separate written agreement.
+
+6. YOUR DATA
+All monitoring data, configuration and credentials are stored in systems you control (see the Privacy and Data Collection Notice). You are responsible for backups of the repository databases, for the accounts and permissions you grant the Software on monitored instances, and for compliance with laws applicable to the data on those instances.
+
+7. RECOMMENDATIONS AND SCRIPTS
+The Software may display findings, recommendations and T-SQL scripts. They are advisory. The Software does not execute remediation scripts automatically; you are responsible for reviewing, testing and approving any change before running it in your environment.
+
+8. UPDATES
+The Software can check a publisher-designated release channel for newer versions. Updates are installed only when an administrator chooses to apply them.
+
+9. THIRD-PARTY COMPONENTS
+The Software includes third-party open-source components licensed under their own terms (for example YARP, MIT License). Those terms apply to those components.
+
+10. WARRANTY DISCLAIMER
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+11. LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE PUBLISHER SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, OR FOR LOSS OF DATA, PROFITS OR BUSINESS INTERRUPTION, ARISING FROM THE USE OF OR INABILITY TO USE THE SOFTWARE.
+
+12. TERMINATION
+This Agreement ends automatically if you breach it. On termination you must stop using the Software and uninstall it. Sections 6, 10 and 11 survive termination.
